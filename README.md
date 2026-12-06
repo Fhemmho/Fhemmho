@@ -38,3 +38,4 @@ Architected and operated a local SOC detection environment integrating **Elastic
 - **Target Roles:** Tier-2 SOC Analyst | Incident Response Analyst | Cyber Defense Analyst (UK / Remote)
 - **Email:** [Oluwafemiosasona41@gmail.com](mailto:Oluwafemiosasona41@gmail.com)
 - **LinkedIn:** [linkedin.com/in/oluwafemi-osasona-4262671ba](https://www.linkedin.com/in/oluwafemi-osasona-4262671ba)
+- **Medium:** [https://medium.com](https://medium.com)
