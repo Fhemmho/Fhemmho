@@ -26,6 +26,11 @@ Architected and operated a local SOC detection environment integrating **Elastic
 
 ---
 
+### Technical Writing & Publications
+- **[Engineering and Tuning Linux SSH Brute-Force Detection in Elastic Security (MITRE ATT&CK T1110)](https://medium.com/@oluwafemiosasona41/engineering-and-tuning-linux-ssh-brute-force-detection-in-elastic-security-mitre-att-ck-t1110-91625e885bc6)** — *Medium*
+
+---
+
 ### Portfolio Repository Structure
 - `incident-reports/` — NIST SP 800-61 incident response reports (`T1071.001`, `T1053.003`, `T1110`)
 - `detection-rules/` — Custom and calibrated EQL/KQL detection rules
@@ -37,5 +42,5 @@ Architected and operated a local SOC detection environment integrating **Elastic
 - **Location:** Luton, England, United Kingdom
 - **Target Roles:** Tier-2 SOC Analyst | Incident Response Analyst | Cyber Defense Analyst (UK / Remote)
 - **Email:** [Oluwafemiosasona41@gmail.com](mailto:Oluwafemiosasona41@gmail.com)
-- **LinkedIn:** [linkedin.com/in/oluwafemi-osasona-4262671ba](https://www.linkedin.com/in/oluwafemi-osasona-4262671ba)
-- **Medium:** [https://medium.com](https://medium.com)
+- **LinkedIn:** [https://linkedin.com](https://linkedin.com)
+- **Medium:** [medium.com/@oluwafemiosasona41](https://medium.com/@oluwafemiosasona41)
