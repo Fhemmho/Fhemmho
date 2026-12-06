@@ -5,7 +5,7 @@ Hands-on Cybersecurity & Security Operations Center (SOC) practitioner focused o
 ---
 
 ## 🛠️ Core Technical Skills & Tools
-- **SIEM & EDR:** Elastic Security (Elasticsearch, Kibana, Fleet, Elastic Agent, Elastic Defend)
+- **SIEM & EDR:** Elastic Security (Elasticsearch, Kibana, Fleet, Elastic Agent, Elastic Defend, Microsoft Defender, Splunk)
 - **Detection Engineering & Tuning:** KQL (Kibana Query Language), EQL (Event Query Language), Custom Sequence & Threshold Detection Rules, False-Positive Reduction
 - **Threat Intelligence & OSINT:** `abuse.ch` (URLhaus, MalwareBazaar, ThreatFox), VirusTotal (RDAP/ASN, Relations, Community), MITRE ATT&CK® Framework
 - **Incident Response:** NIST SP 800-61 Lifecycle (Preparation, Detection & Analysis, Containment, Eradication, Recovery, Post-Incident)
