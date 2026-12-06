@@ -35,5 +35,4 @@ Architected and operated a full local SOC monitoring environment integrating **E
 
 ## 📫 Connect & Collaborate
 - **Focus Roles:** Tier-2 SOC Analyst | Incident Response Analyst | Cyber Defense Analyst (UK / Remote)
-- **LinkedIn:** `[Add your LinkedIn URL here]`
-- **Email:** `[Add your contact email here]`
+- **Email:** `Oluwafemiosasona41@gmail.com`
